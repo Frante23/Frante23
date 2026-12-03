@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Franco Oyarzo Calisto's GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  : 1194, Total PRs: 13, Total Issues: 0, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  : 1195, Total PRs: 13, Total Issues: 0, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 198.29057748977223;
+        stroke-dashoffset: 195.21072061060724;
       }
     }
   
